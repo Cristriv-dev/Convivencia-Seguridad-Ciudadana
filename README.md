@@ -3,6 +3,10 @@
 Proyecto Final Integrador de **Programación I**, Ingeniería de Sistemas, Universidad Libre Seccional Pereira.
 Docente: Diana Carolina Romero Cárdenas · Periodo académico 1-2026
 
+<p align="center">
+  <img src="img/vscode.png" alt="SICSC ejecutándose en Visual Studio Code" width="850">
+</p>
+
 ## Grupo 10: Sword
 
 | Integrante |
