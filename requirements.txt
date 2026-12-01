@@ -1,0 +1,5 @@
+# Para que el programa corra NO hace falta instalar nada (solo Python 3.10+).
+# Estas librerías las pide el PDF del proyecto:
+mysql-connector-python
+pytest
+pylint

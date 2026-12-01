@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+
+# credenciales de MySQL (copiar config_ejemplo.py como config.py)
+database/config.py
+.env
