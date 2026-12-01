@@ -1,0 +1,215 @@
+delito,cuadro,territorio,nombre_territorio,categoria,total_miles,porcentaje,cve
+VIC,5,05001,Medellín,Total,139.887,6.295,8.639
+VIC,5,05001,Medellín,Hombres,72.948,7.075,9.842
+VIC,5,05001,Medellín,Mujeres,66.939,5.62,10.778
+VIC,5,08001,Barranquilla,Total,60.75,5.758,8.18
+VIC,5,08001,Barranquilla,Hombres,33.482,6.702,9.681
+VIC,5,08001,Barranquilla,Mujeres,27.268,4.909,10.396
+VIC,5,11001,Bogotá D.C.,Total,970.605,14.685,5.923
+VIC,5,11001,Bogotá D.C.,Hombres,512.187,16.41,6.69
+VIC,5,11001,Bogotá D.C.,Mujeres,458.419,13.142,7.19
+VIC,5,13001,Cartagena,Total,69.968,9.527,7.265
+VIC,5,13001,Cartagena,Hombres,36.439,10.534,8.064
+VIC,5,13001,Cartagena,Mujeres,33.529,8.629,8.909
+VIC,5,17001,Manizales,Total,28.774,7.714,7.885
+VIC,5,17001,Manizales,Hombres,13.461,7.836,9.843
+VIC,5,17001,Manizales,Mujeres,15.313,7.609,8.561
+VIC,5,23001,Montería,Total,16.057,5.109,8.751
+VIC,5,23001,Montería,Hombres,7.743,5.24,10.546
+VIC,5,23001,Montería,Mujeres,8.314,4.993,9.8
+VIC,5,50001,Villavicencio,Total,66.394,16.22,5.384
+VIC,5,50001,Villavicencio,Hombres,35.796,18.158,6.634
+VIC,5,50001,Villavicencio,Mujeres,30.598,14.42,6.414
+VIC,5,52001,Pasto,Total,39.115,15.261,4.531
+VIC,5,52001,Pasto,Hombres,18.283,15.764,5.783
+VIC,5,52001,Pasto,Mujeres,20.832,14.845,5.191
+VIC,5,54001,Cúcuta,Total,63.597,10.578,6.251
+VIC,5,54001,Cúcuta,Hombres,30.524,10.635,7.896
+VIC,5,54001,Cúcuta,Mujeres,33.073,10.526,7.282
+VIC,5,66001,Pereira,Total,22.305,6.384,8.29
+VIC,5,66001,Pereira,Hombres,11.029,7.025,9.945
+VIC,5,66001,Pereira,Mujeres,11.276,5.861,10.083
+VIC,5,68001,Bucaramanga,Total,38.911,7.666,7.001
+VIC,5,68001,Bucaramanga,Hombres,20.173,8.497,8.851
+VIC,5,68001,Bucaramanga,Mujeres,18.738,6.936,8.595
+VIC,5,73001,Ibagué,Total,42.8,10.192,7.515
+VIC,5,73001,Ibagué,Hombres,21.31,10.917,8.515
+VIC,5,73001,Ibagué,Mujeres,21.49,9.562,9.487
+VIC,5,76001,Cali,Total,164.152,9.003,7.745
+VIC,5,76001,Cali,Hombres,85.783,10.603,8.588
+VIC,5,76001,Cali,Mujeres,78.369,7.726,9.921
+VIC,5,CAB,Cabeceras,Total,2833.156,9.008,3.388
+VIC,5,CAB,Cabeceras,Hombres,1429.773,9.69,4.085
+VIC,5,CAB,Cabeceras,Mujeres,1403.383,8.405,3.801
+VIC,5,NAC,Total nacional,Total,3353.039,8.38,3.196
+VIC,5,NAC,Total nacional,Hombres,1707.317,8.895,3.844
+VIC,5,NAC,Total nacional,Mujeres,1645.721,7.906,3.595
+VIC,5,RUR,Centro poblado y rural disperso,Total,519.883,6.074,8.128
+VIC,5,RUR,Centro poblado y rural disperso,Hombres,277.545,6.253,10.369
+VIC,5,RUR,Centro poblado y rural disperso,Mujeres,242.339,5.881,8.57
+VIC,5,T13,Total 13 ciudades,Total,1723.317,10.994,3.541
+VIC,5,T13,Total 13 ciudades,Hombres,899.158,12.29,4.043
+VIC,5,T13,Total 13 ciudades,Mujeres,824.159,9.859,4.267
+VIC,5,T28,Total 28 ciudades,Total,2108.39,10.802,3.101
+VIC,5,T28,Total 28 ciudades,Hombres,1096.444,12.035,3.572
+VIC,5,T28,Total 28 ciudades,Mujeres,1011.946,9.722,3.74
+HRE,9,05001,Medellín,Total,11.619,1.107,25.343
+HRE,9,08001,Barranquilla,Total,3.557,0.866,22.863
+HRE,9,11001,Bogotá D.C.,Total,31.885,0.995,24.256
+HRE,9,13001,Cartagena,Total,5.356,1.737,21.627
+HRE,9,17001,Manizales,Total,2.598,1.501,20.34
+HRE,9,23001,Montería,Total,1.788,1.453,18.897
+HRE,9,50001,Villavicencio,Total,6.254,3.236,12.265
+HRE,9,52001,Pasto,Total,2.505,2.182,15.712
+HRE,9,54001,Cúcuta,Total,8.707,3.424,14.144
+HRE,9,66001,Pereira,Total,1.083,0.605,31.556
+HRE,9,68001,Bucaramanga,Total,1.556,0.688,27.879
+HRE,9,73001,Ibagué,Total,3.129,1.53,19.654
+HRE,9,76001,Cali,Total,7.648,0.909,25.91
+HRE,9,CAB,Cabeceras,Total,194.021,1.35,10.649
+HRE,9,NAC,Total nacional,Total,228.422,1.256,9.625
+HRE,9,RUR,Centro poblado y rural disperso,Total,34.402,0.901,19.691
+HRE,9,T13,Total 13 ciudades,Total,87.687,1.204,10.059
+HRE,9,T28,Total 28 ciudades,Total,119.442,1.33,8.5
+HPE,12,05001,Medellín,Total,51.327,2.31,13.157
+HPE,12,05001,Medellín,Hombres,26.023,2.524,16.195
+HPE,12,05001,Medellín,Mujeres,25.304,2.125,17.81
+HPE,12,08001,Barranquilla,Total,30.045,2.848,10.91
+HPE,12,08001,Barranquilla,Hombres,17.388,3.48,13.349
+HPE,12,08001,Barranquilla,Mujeres,12.658,2.279,13.522
+HPE,12,11001,Bogotá D.C.,Total,453.644,6.864,7.667
+HPE,12,11001,Bogotá D.C.,Hombres,230.954,7.399,9.94
+HPE,12,11001,Bogotá D.C.,Mujeres,222.69,6.384,10.032
+HPE,12,13001,Cartagena,Total,25.592,3.485,9.214
+HPE,12,13001,Cartagena,Hombres,14.505,4.193,11.523
+HPE,12,13001,Cartagena,Mujeres,11.088,2.854,11.696
+HPE,12,17001,Manizales,Total,6.614,1.773,13.572
+HPE,12,17001,Manizales,Hombres,2.831,1.648,20.388
+HPE,12,17001,Manizales,Mujeres,3.783,1.88,17.538
+HPE,12,23001,Montería,Total,4.512,1.436,13.608
+HPE,12,23001,Montería,Hombres,2.069,1.4,18.568
+HPE,12,23001,Montería,Mujeres,2.443,1.467,17.956
+HPE,12,50001,Villavicencio,Total,25.957,6.341,7.261
+HPE,12,50001,Villavicencio,Hombres,14.564,7.388,10.107
+HPE,12,50001,Villavicencio,Mujeres,11.393,5.369,9.238
+HPE,12,52001,Pasto,Total,19.58,7.639,5.956
+HPE,12,52001,Pasto,Hombres,7.707,6.645,9.708
+HPE,12,52001,Pasto,Mujeres,11.873,8.461,6.601
+HPE,12,54001,Cúcuta,Total,21.506,3.577,9.309
+HPE,12,54001,Cúcuta,Hombres,9.948,3.466,13.452
+HPE,12,54001,Cúcuta,Mujeres,11.558,3.679,11.924
+HPE,12,66001,Pereira,Total,5.648,1.617,13.188
+HPE,12,66001,Pereira,Hombres,2.85,1.816,17.493
+HPE,12,66001,Pereira,Mujeres,2.798,1.454,18.355
+HPE,12,68001,Bucaramanga,Total,19.2,3.783,8.112
+HPE,12,68001,Bucaramanga,Hombres,9.886,4.164,10.752
+HPE,12,68001,Bucaramanga,Mujeres,9.314,3.447,12.229
+HPE,12,73001,Ibagué,Total,17.116,4.076,9.527
+HPE,12,73001,Ibagué,Hombres,9.153,4.689,11.718
+HPE,12,73001,Ibagué,Mujeres,7.963,3.543,13.599
+HPE,12,76001,Cali,Total,63.088,3.46,9.283
+HPE,12,76001,Cali,Hombres,32.499,4.017,11.816
+HPE,12,76001,Cali,Mujeres,30.588,3.016,13.267
+HPE,12,CAB,Cabeceras,Total,1069.39,3.4,4.375
+HPE,12,CAB,Cabeceras,Hombres,522.401,3.54,6.021
+HPE,12,CAB,Cabeceras,Mujeres,546.989,3.276,5.739
+HPE,12,NAC,Total nacional,Total,1173.382,2.933,4.303
+HPE,12,NAC,Total nacional,Hombres,569.924,2.969,5.788
+HPE,12,NAC,Total nacional,Mujeres,603.458,2.899,5.644
+HPE,12,RUR,Centro poblado y rural disperso,Total,103.992,1.215,18.099
+HPE,12,RUR,Centro poblado y rural disperso,Hombres,47.523,1.071,23.324
+HPE,12,RUR,Centro poblado y rural disperso,Mujeres,56.47,1.37,22.815
+HPE,12,T13,Total 13 ciudades,Total,743.831,4.745,4.887
+HPE,12,T13,Total 13 ciudades,Hombres,380.378,5.199,6.305
+HPE,12,T13,Total 13 ciudades,Mujeres,363.453,4.348,6.438
+HPE,12,T28,Total 28 ciudades,Total,898.507,4.603,4.302
+HPE,12,T28,Total 28 ciudades,Hombres,446.911,4.906,5.686
+HPE,12,T28,Total 28 ciudades,Mujeres,451.597,4.339,5.58
+HVE,17,05001,Medellín,Total,9.72,2.807,21.614
+HVE,17,08001,Barranquilla,Total,8.151,6.284,17.09
+HVE,17,11001,Bogotá D.C.,Total,77.833,4.605,14.914
+HVE,17,13001,Cartagena,Total,3.377,2.699,22.866
+HVE,17,17001,Manizales,Total,1.86,1.995,27.68
+HVE,17,23001,Montería,Total,0.697,1.0,30.648
+HVE,17,50001,Villavicencio,Total,5.497,4.565,15.736
+HVE,17,52001,Pasto,Total,3.947,6.174,11.847
+HVE,17,54001,Cúcuta,Total,5.968,5.431,13.935
+HVE,17,66001,Pereira,Total,2.326,2.8,23.473
+HVE,17,68001,Bucaramanga,Total,3.322,2.738,21.016
+HVE,17,73001,Ibagué,Total,4.551,4.551,18.328
+HVE,17,76001,Cali,Total,19.692,4.117,17.685
+HVE,17,CAB,Cabeceras,Total,231.897,3.218,8.583
+HVE,17,NAC,Total nacional,Total,277.558,3.058,8.418
+HVE,17,RUR,Centro poblado y rural disperso,Total,45.661,2.442,28.135
+HVE,17,T13,Total 13 ciudades,Total,146.94,4.161,8.513
+HVE,17,T28,Total 28 ciudades,Total,182.68,4.17,7.533
+HBI,20,05001,Medellín,Total,1.844,8.014,50.891
+HBI,20,08001,Barranquilla,Total,0.489,3.487,57.579
+HBI,20,11001,Bogotá D.C.,Total,53.691,6.64,17.662
+HBI,20,13001,Cartagena,Total,0.411,5.007,67.877
+HBI,20,23001,Montería,Total,0.105,0.878,72.497
+HBI,20,50001,Villavicencio,Total,1.341,5.887,25.914
+HBI,20,52001,Pasto,Total,0.45,6.293,35.004
+HBI,20,54001,Cúcuta,Total,0.748,4.12,43.024
+HBI,20,66001,Pereira,Total,0.08,0.65,99.598
+HBI,20,73001,Ibagué,Total,0.203,1.549,71.904
+HBI,20,76001,Cali,Total,3.251,4.743,35.127
+HBI,20,CAB,Cabeceras,Total,76.311,4.577,14.547
+HBI,20,NAC,Total nacional,Total,80.769,4.28,14.025
+HBI,20,RUR,Centro poblado y rural disperso,Total,4.458,2.027,59.284
+HBI,20,T13,Total 13 ciudades,Total,62.614,6.124,15.35
+HBI,20,T28,Total 28 ciudades,Total,70.169,5.77,14.429
+RIN,22,05001,Medellín,Total,14.168,0.638,23.398
+RIN,22,08001,Barranquilla,Total,3.264,0.309,35.598
+RIN,22,11001,Bogotá D.C.,Total,57.513,0.87,21.588
+RIN,22,13001,Cartagena,Total,3.55,0.483,21.829
+RIN,22,17001,Manizales,Total,1.157,0.31,36.229
+RIN,22,23001,Montería,Total,0.635,0.202,32.65
+RIN,22,50001,Villavicencio,Total,5.265,1.286,13.891
+RIN,22,52001,Pasto,Total,1.511,0.589,19.822
+RIN,22,54001,Cúcuta,Total,2.138,0.356,23.746
+RIN,22,66001,Pereira,Total,0.724,0.207,33.937
+RIN,22,68001,Bucaramanga,Total,1.537,0.303,27.844
+RIN,22,73001,Ibagué,Total,3.155,0.751,32.751
+RIN,22,76001,Cali,Total,11.507,0.631,32.315
+RIN,22,CAB,Cabeceras,Total,162.847,0.518,11.176
+RIN,22,NAC,Total nacional,Total,195.873,0.49,10.637
+RIN,22,RUR,Centro poblado y rural disperso,Total,33.026,0.386,31.063
+RIN,22,T13,Total 13 ciudades,Total,106.124,0.677,12.759
+RIN,22,T28,Total 28 ciudades,Total,131.495,0.674,10.925
+EXT,25,05001,Medellín,Total,13.913,0.626,19.552
+EXT,25,08001,Barranquilla,Total,8.064,0.764,16.469
+EXT,25,11001,Bogotá D.C.,Total,126.83,1.919,13.47
+EXT,25,13001,Cartagena,Total,13.798,1.879,13.535
+EXT,25,17001,Manizales,Total,7.307,1.959,12.602
+EXT,25,23001,Montería,Total,2.961,0.942,14.149
+EXT,25,50001,Villavicencio,Total,10.322,2.522,10.255
+EXT,25,52001,Pasto,Total,5.747,2.242,11.149
+EXT,25,54001,Cúcuta,Total,8.181,1.361,12.888
+EXT,25,66001,Pereira,Total,4.178,1.196,16.001
+EXT,25,68001,Bucaramanga,Total,5.604,1.104,16.916
+EXT,25,73001,Ibagué,Total,4.798,1.143,16.983
+EXT,25,76001,Cali,Total,18.405,1.009,18.677
+EXT,25,CAB,Cabeceras,Total,435.786,1.386,6.712
+EXT,25,NAC,Total nacional,Total,492.992,1.232,6.445
+EXT,25,RUR,Centro poblado y rural disperso,Total,57.206,0.668,19.126
+EXT,25,T13,Total 13 ciudades,Total,230.108,1.468,7.798
+EXT,25,T28,Total 28 ciudades,Total,295.059,1.512,6.619
+DIG,30,05001,Medellín,Total,48.583,2.46,13.816
+DIG,30,08001,Barranquilla,Total,12.839,1.461,15.45
+DIG,30,11001,Bogotá D.C.,Total,265.412,4.506,10.193
+DIG,30,13001,Cartagena,Total,16.617,2.445,11.631
+DIG,30,17001,Manizales,Total,11.502,3.472,10.735
+DIG,30,23001,Montería,Total,4.649,1.713,13.544
+DIG,30,50001,Villavicencio,Total,18.969,5.197,8.449
+DIG,30,52001,Pasto,Total,6.128,2.697,10.613
+DIG,30,54001,Cúcuta,Total,13.016,2.555,10.801
+DIG,30,66001,Pereira,Total,10.246,3.677,11.96
+DIG,30,68001,Bucaramanga,Total,10.243,2.216,12.898
+DIG,30,73001,Ibagué,Total,12.588,3.362,11.284
+DIG,30,76001,Cali,Total,52.823,3.145,12.156
+DIG,30,CAB,Cabeceras,Total,770.107,2.822,5.57
+DIG,30,NAC,Total nacional,Total,832.575,2.49,5.379
+DIG,30,RUR,Centro poblado y rural disperso,Total,62.468,1.017,17.149
+DIG,30,T13,Total 13 ciudades,Total,483.615,3.474,5.996
+DIG,30,T28,Total 28 ciudades,Total,595.857,3.425,5.184
